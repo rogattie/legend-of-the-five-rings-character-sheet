@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Winky+Rough:ital,wght@0,300..900;1,300..900&display=swap');
+
+:root {
+    --skill-description-text-size: 10px;
+    --character-info-description: 11px;
+}
+
+body {
+    color: black;
+    background-color: #F1E9D2;
+    font-family: "Winky Rough", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.basic-info-name-show {
+    border-bottom: 1px solid black;
+    padding: 4px;
+}
+
+.basic-info-description {
+    font-size: var(--character-info-description);
+}
+
+.skill-box, .basic-info-box {
+    width: 330px;
+    /* display: flex
+    /* align-items: center; */
+    /* justify-content: center; */
+}
+
+.skill-box-name {
+    /* position: absolute; */
+    align-self: center;
+    text-align: center;
+}
+
+#character-name {
+    font-size: 20px;
+}
+
+.skill-rank {
+    /* align-self: center; */
+    text-align: center;
+}
+
+.skill-family {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+.skill-family tr {
+    border-bottom: 1px solid black;
+}
+
+.skill-family td {
+    padding: 4px;
+    /* text-align: center; */
+    
+}
+
+.skill-rank-value {
+    text-align: center;
+}
+
+.skill-family .skill-name {
+    padding-right: 4px;
+    text-decoration: solid;
+}
+
+.skill-family .skill-description {
+    font-size: var(--skill-description-text-size);
+    font-style: italic;
+}
