@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Shantell+Sans:ital,wght@0,300..800;1,300..800&family=Winky+Rough:ital,wght@0,300..900;1,300..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Merienda:wght@300..900&family=Shantell+Sans:ital,wght@0,300..800;1,300..800&family=Shippori+Mincho&family=Winky+Rough:ital,wght@0,300..900;1,300..900&display=swap');
 
 /* 
 
@@ -22,19 +22,36 @@
     "SPAC" 0;
 }
 
+
+.merienda-<uniquifier> {
+  font-family: "Merienda", cursive;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+.shippori-mincho-regular {
+  font-family: "Shippori Mincho", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
 */
 
 
 :root {
     /* COLORS */
-    --background-color: #f1e2be; 
-    --main-text-color: #000000;
+    --background-color: #F0E6CC; 
+    --main-text-color: #2D2926;
 
     /* FONTS */
     --main-font: "Winky Rough", sans-serif;
     --handwritten-font: "Shantell Sans", cursive;
+    --header-font: "Merienda", cursive;
 
     /* FONT SIZES */
+    --section-header: 18px;
     --basic-text: 13px;
     --description-text: 10px;
 }
@@ -46,16 +63,29 @@ body {
     font-size: var(--basic-text);
 }
 
+.ink-separator {
+    height: 1px;
+    background: linear-gradient(
+        to right,
+        transparent,       /* zanika od lewej */
+        #2D2926 30%,       /* pełny kolor od 30% */
+        #2D2926 70%,       /* pełny kolor do 70% */
+        transparent        /* zanika do prawej */
+    );
+    margin: 1px 0;
+}
+
+.header {
+    font-size: var(--section-header);
+    font-style: normal;
+    font-family: var(--header-font);
+}
+
 .columns-section {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
     gap: 5px;
     align-items: start;
-}
-
-.single-container {
-    /* border: 1px solid black; */
-    padding: 3px;
 }
 
 /* CHARACTER INFO */
