@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Shantell+Sans:ital,wght@0,300..800;1,300..800&family=Winky+Rough:ital,wght@0,300..900;1,300..900&display=swap');
+
+/* 
+
+.winky-rough-<uniquifier> {
+  font-family: "Winky Rough", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+
+
+.shantell-sans-<uniquifier> {
+  font-family: "Shantell Sans", cursive;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "BNCE" 0,
+    "INFM" 0,
+    "SPAC" 0;
+}
+
+*/
+
+
+:root {
+    /* COLORS */
+    --background-color: #f1e2be; 
+    --main-text-color: #000000;
+
+    /* FONTS */
+    --main-font: "Winky Rough", sans-serif;
+    --handwritten-font: "Shantell Sans", cursive;
+
+    /* FONT SIZES */
+    --basic-text: 13px;
+    --description-text: 10px;
+}
+
+body {
+    background-color: var(--background-color);
+    color: var(--main-text-color);
+    font-family: var(--main-font);
+    font-size: var(--basic-text);
+}
+
+.columns-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 5px;
+    align-items: start;
+}
+
+.single-container {
+    /* border: 1px solid black; */
+    padding: 3px;
+}
+
+/* CHARACTER INFO */
+.character-info-value {
+    border-bottom: 1px solid #000000;
+    font-family: var(--handwritten-font);
+}
+.character-info-description {
+    font-size: var(--description-text);
+}
