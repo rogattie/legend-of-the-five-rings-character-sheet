@@ -66,3 +66,17 @@ body {
 .character-info-description {
     font-size: var(--description-text);
 }
+
+.character-info, .table-clan-family {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.character-info, .table-school {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+#character-school {
+    width: 85%;
+}
